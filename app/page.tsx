@@ -553,7 +553,7 @@ export default function BirthdayInvitation() {
                       <div className="relative">
                         <span className="absolute -left-[42px] top-1 h-5 w-5 rounded-full border-4 border-white bg-pink-400 shadow-sm" />
                         <div className="bg-pink-50/50 p-4 rounded-xl -mt-2 hover:bg-pink-50 transition-colors">
-                          <span className="inline-block px-3 py-1 bg-pink-200 text-pink-700 text-sm font-bold rounded-full mb-2">15:30</span>
+                          <span className="inline-block px-3 py-1 bg-pink-200 text-pink-700 text-sm font-bold rounded-full mb-2">16:00</span>
                           <h4 className="text-lg font-bold text-gray-800">Khai tiệc</h4>
                           <p className="text-gray-500 text-sm">Thưởng thức tiệc ngọt, thổi nến và cắt bánh</p>
                         </div>
@@ -563,7 +563,7 @@ export default function BirthdayInvitation() {
                       <div className="relative">
                         <span className="absolute -left-[42px] top-1 h-5 w-5 rounded-full border-4 border-white bg-pink-500 shadow-sm" />
                         <div className="bg-pink-50/50 p-4 rounded-xl -mt-2 hover:bg-pink-50 transition-colors">
-                          <span className="inline-block px-3 py-1 bg-pink-200 text-pink-700 text-sm font-bold rounded-full mb-2">16:00</span>
+                          <span className="inline-block px-3 py-1 bg-pink-200 text-pink-700 text-sm font-bold rounded-full mb-2">16:30</span>
                           <h4 className="text-lg font-bold text-gray-800">Hoạt động</h4>
                           <p className="text-gray-500 text-sm">Xem biểu diễn ảo thuật đặc sắc</p>
                         </div>
@@ -573,7 +573,7 @@ export default function BirthdayInvitation() {
                       <div className="relative">
                         <span className="absolute -left-[42px] top-1 h-5 w-5 rounded-full border-4 border-white bg-pink-300 shadow-sm" />
                         <div className="bg-pink-50/50 p-4 rounded-xl -mt-2 hover:bg-pink-50 transition-colors">
-                          <span className="inline-block px-3 py-1 bg-pink-200 text-pink-700 text-sm font-bold rounded-full mb-2">16:30</span>
+                          <span className="inline-block px-3 py-1 bg-pink-200 text-pink-700 text-sm font-bold rounded-full mb-2">17:00</span>
                           <h4 className="text-lg font-bold text-gray-800">Tan tiệc</h4>
                           <p className="text-gray-500 text-sm">Kết thúc sự kiện</p>
                         </div>
